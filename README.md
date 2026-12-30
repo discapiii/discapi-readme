@@ -4,6 +4,10 @@
 
 A **DiscAPI** é uma plataforma de dados do Discord em formato JSON e de **cards de perfil em SVG** (imagens dinâmicas prontas para colocar em sites, READMEs e aplicações).
 
+<img width="797" height="911" alt="image" src="https://github.com/user-attachments/assets/e2f5f69f-f669-40ac-9657-844fbf897484" />
+<img width="627" height="449" alt="image" src="https://github.com/user-attachments/assets/230d419e-eb97-460e-99ce-97b06e8f1e97" />
+<img width="577" height="911" alt="image" src="https://github.com/user-attachments/assets/b7cdd437-13d5-411f-871b-570e9b032c8f" />
+
 ## Links oficiais
 
 - **Site e painel:** [https://www.discapi.site](https://www.discapi.site)
@@ -155,14 +159,7 @@ https://api.discapi.site/v1/card/123456789012345678
 **© 2026 DiscAPI — Todos os direitos reservados.**
 
 - Este documento é disponibilizado **exclusivamente para apresentação, consulta e explicação do funcionamento da plataforma DiscAPI**.
-
-<img width="797" height="911" alt="image" src="https://github.com/user-attachments/assets/e2f5f69f-f669-40ac-9657-844fbf897484" />
-<img width="627" height="449" alt="image" src="https://github.com/user-attachments/assets/230d419e-eb97-460e-99ce-97b06e8f1e97" />
-<img width="577" height="911" alt="image" src="https://github.com/user-attachments/assets/b7cdd437-13d5-411f-871b-570e9b032c8f" />
-
-<img width="577" height="911" alt="image" src="https://github.com/user-attachments/assets/0a13ef8f-941a-42d8-a1df-bf3d313f7d3d" />
-
-
 - **Nenhum código-fonte da DiscAPI é distribuído neste repositório.** Todo o software (frontend, backend, banco de dados, integrações e design) é proprietário e fechado.
 - O acesso a este documento **não concede licença, permissão ou direito** de copiar, reproduzir, modificar, redistribuir, vender, sublicenciar ou utilizar comercialmente qualquer parte do software, da marca, do layout ou da documentação da DiscAPI sem **autorização prévia, expressa e por escrito** dos titulares.
 - Caso queira integrar, divulgar ou usar a DiscAPI oficial em seu projeto ou comunidade, utilize os canais oficiais listados no topo desta página.
+
